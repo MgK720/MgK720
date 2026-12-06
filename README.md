@@ -3,6 +3,7 @@
 **Rest Lords — Full-Stack Web Developer**
 
 *Career progression:* Junior Website Specialist → Website Specialist → **Full-Stack Web Developer**
+
 My current role spans a broad range of technical responsibilities across the full software development lifecycle, including solution design, system architecture, frontend and backend development, debugging, bug fixing, performance optimization, system integrations, business process automation, deployment, and ongoing maintenance.
 
 I work on both existing systems and new solutions, often independently designing, developing, implementing, and maintaining custom tools, applications, and functionalities tailored to evolving business and operational needs.

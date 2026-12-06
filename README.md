@@ -1,6 +1,6 @@
 ### **Professional experience & tech stack**
 
-**Rest Lords — Full-Stack Web Developer**
+**Rest Lords - Full-Stack Web Developer**
 
 *Career progression:* Junior Website Specialist → Website Specialist → **Full-Stack Web Developer**
 

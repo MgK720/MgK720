@@ -1,5 +1,11 @@
-### **Tech stack in my current role (Rest Lords – <s>Junior</s> Website Specialist)**
-This section outlines the technologies and tools I actively use in my current role, covering website development, backend customization, automation, and internal process support.
+### **Professional experience & tech stack**
+
+**Rest Lords — Full-Stack Web Developer**
+
+*Career progression:* Junior Website Specialist → Website Specialist → **Full-Stack Web Developer**
+My current role spans a broad range of technical responsibilities across the full software development lifecycle, including solution design, system architecture, frontend and backend development, debugging, bug fixing, performance optimization, system integrations, business process automation, deployment, and ongoing maintenance.
+
+I work on both existing systems and new solutions, often independently designing, developing, implementing, and maintaining custom tools, applications, and functionalities tailored to evolving business and operational needs.
 
 <p align="center">
   <a href="https://restlords.com/pl" title="Polish version"><strong>PL</strong></a>
